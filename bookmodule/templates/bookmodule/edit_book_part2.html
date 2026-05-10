@@ -1,0 +1,21 @@
+{% extends "layouts/base.html" %}
+
+{% block title %}Edit Book{% endblock %}
+
+{% block content %}
+
+<h1>Edit Book Using Django Forms</h1>
+
+<form method="POST">
+
+    {% csrf_token %}
+
+    {{ form.as_p }}
+
+    <button type="submit">
+        Update
+    </button>
+
+</form>
+
+{% endblock %}
